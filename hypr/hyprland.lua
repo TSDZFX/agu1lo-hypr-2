@@ -91,6 +91,7 @@ local menu = "hyprlauncher"
 hl.on("hyprland.start", function()
 	hl.exec_cmd(terminal)
 	hl.exec_cmd("waybar")
+	hl.exec_cmd("hyprpaper")
 	hl.exec_cmd("openrgb")
 	hl.exec_cmd("swaybg -o eDP-1 -i $HOME//marc/.rice/wallpapers/Keep/a_street_lights_at_night_01.jpg -m fill -o HDMI-A-1 -i $HOME/marc/.rice/wallpapers/Keep/a_street_lights_at_night_01.jpg -m fill")
 end)
